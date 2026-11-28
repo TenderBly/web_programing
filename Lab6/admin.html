@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="uk">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Адміністрування – Каталог відеоігор
+  </title>
+  <meta content="Адміністрування: навчальний каталог відеоігор Владислава Чесного" name="description"/>
+  <link href="favicon.ico" rel="icon"/>
+  <link href="css/main.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <p class="site-header__brand">
+    <strong>
+     Каталог відеоігор
+    </strong>
+   </p>
+   <nav aria-label="Основна навігація" class="site-nav">
+    <ul>
+     <li>
+      <a href="index.html">
+       Каталог
+      </a>
+     </li>
+     <li>
+      <a href="details.html">
+       Деталі гри
+      </a>
+     </li>
+     <li>
+      <a href="about.html">
+       Про проєкт
+      </a>
+     </li>
+    </ul>
+   </nav>
+   <form action="index.html" class="site-header__search" method="get">
+    <label for="site-search">
+     Пошук гри
+    </label>
+    <input id="site-search" name="q" type="search"/>
+    <button type="submit">
+     Знайти
+    </button>
+   </form>
+  </header>
+  <main>
+   <h1>
+    Адміністрування
+   </h1>
+   <p>
+    Навчальна імітація адміністративного інтерфейсу. Дані не зберігаються.
+   </p>
+   <div class="table-wrap">
+    <table>
+     <caption>
+      Елементи каталогу
+     </caption>
+     <thead>
+      <tr>
+       <th scope="col">
+        Назва
+       </th>
+       <th scope="col">
+        Жанр
+       </th>
+       <th scope="col">
+        Години
+       </th>
+       <th scope="col">
+        Статус
+       </th>
+       <th scope="col">
+        Дії
+       </th>
+      </tr>
+     </thead>
+     <tbody>
+      <tr>
+       <th scope="row">
+        The Witcher 3: Wild Hunt
+       </th>
+       <td>
+        RPG
+       </td>
+       <td>
+        100
+       </td>
+       <td>
+        Пройдено
+       </td>
+       <td>
+        <span class="row-actions">
+         <a href="admin-edit.html">
+          Редагувати The Witcher 3: Wild Hunt
+         </a>
+        </span>
+       </td>
+      </tr>
+      <tr>
+       <th scope="row">
+        Cyberpunk 2077
+       </th>
+       <td>
+        Action/RPG
+       </td>
+       <td>
+        60
+       </td>
+       <td>
+        Пройдено
+       </td>
+       <td>
+        <span class="row-actions">
+         <a href="admin-edit.html">
+          Редагувати Cyberpunk 2077
+         </a>
+        </span>
+       </td>
+      </tr>
+      <tr>
+       <th scope="row">
+        Minecraft
+       </th>
+       <td>
+        Пісочниця
+       </td>
+       <td>
+        500
+       </td>
+       <td>
+        Не пройдено
+       </td>
+       <td>
+        <span class="row-actions">
+         <a href="admin-edit.html">
+          Редагувати Minecraft
+         </a>
+        </span>
+       </td>
+      </tr>
+      <tr>
+       <th scope="row">
+        Portal 2
+       </th>
+       <td>
+        Головоломка
+       </td>
+       <td>
+        10
+       </td>
+       <td>
+        Пройдено
+       </td>
+       <td>
+        <span class="row-actions">
+         <a href="admin-edit.html">
+          Редагувати Portal 2
+         </a>
+        </span>
+       </td>
+      </tr>
+      <tr>
+       <th scope="row">
+        Half-Life 2
+       </th>
+       <td>
+        Шутер
+       </td>
+       <td>
+        15
+       </td>
+       <td>
+        Пройдено
+       </td>
+       <td>
+        <span class="row-actions">
+         <a href="admin-edit.html">
+          Редагувати Half-Life 2
+         </a>
+        </span>
+       </td>
+      </tr>
+      <tr>
+       <th scope="row">
+        Stardew Valley
+       </th>
+       <td>
+        Симулятор фермера
+       </td>
+       <td>
+        80
+       </td>
+       <td>
+        Не пройдено
+       </td>
+       <td>
+        <span class="row-actions">
+         <a href="admin-edit.html">
+          Редагувати Stardew Valley
+         </a>
+        </span>
+       </td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+   <h2>
+    Додавання гри
+   </h2>
+   <form action="admin.html" class="form" id="item-form" method="get">
+    <fieldset>
+     <legend>
+      Основні дані
+     </legend>
+     <p>
+      <label for="title">
+       Назва
+      </label>
+      <input id="title" maxlength="100" minlength="2" name="title" required="" type="text"/>
+     </p>
+     <p>
+      <label for="image">
+       Обкладинка
+      </label>
+      <input accept="image/jpeg,image/webp,image/png" id="image" name="image" type="file"/>
+     </p>
+     <p>
+      <label for="genre">
+       Жанр
+      </label>
+      <select id="genre" name="genre" required="">
+       <option value="">
+        Оберіть жанр
+       </option>
+       <option>
+        RPG
+       </option>
+       <option>
+        Action/RPG
+       </option>
+       <option>
+        Пісочниця
+       </option>
+       <option>
+        Головоломка
+       </option>
+       <option>
+        Шутер
+       </option>
+       <option>
+        Симулятор фермера
+       </option>
+      </select>
+     </p>
+     <p>
+      <label for="platform">
+       Платформа
+      </label>
+      <select id="platform" name="platform" required="">
+       <option value="">
+        Оберіть платформу
+       </option>
+       <optgroup label="Комп’ютери">
+        <option>
+         PC
+        </option>
+        <option value="PC / Консолі">
+         PC / Консолі
+        </option>
+       </optgroup>
+       <optgroup label="Консолі">
+        <option>
+         PlayStation
+        </option>
+        <option>
+         Xbox
+        </option>
+        <option>
+         Nintendo Switch
+        </option>
+       </optgroup>
+      </select>
+     </p>
+     <p>
+      <label for="hours">
+       Час проходження, год
+      </label>
+      <input aria-describedby="hours-hint" id="hours" max="10000" min="1" name="hours" required="" step="1" type="number"/>
+      <small class="hint" id="hours-hint">
+       Від 1 до 10000 годин.
+      </small>
+     </p>
+     <p>
+      <label for="release">
+       Дата випуску
+      </label>
+      <input id="release" max="2026-12-31" min="1970-01-01" name="releaseDate" required="" type="date"/>
+     </p>
+     <p>
+      <label for="code">
+       Код гри
+      </label>
+      <input aria-describedby="code-hint" id="code" name="code" pattern="[A-Z]{2}[0-9]{3}" required="" type="text"/>
+      <small class="hint" id="code-hint">
+       Дві великі латинські літери та три цифри.
+      </small>
+     </p>
+    </fieldset>
+    <fieldset>
+     <legend>
+      Опис і проходження
+     </legend>
+     <p>
+      <label for="description-input">
+       Опис
+      </label>
+      <textarea id="description-input" maxlength="1000" name="description" rows="4"></textarea>
+     </p>
+     <p class="check">
+      <label>
+       <input name="completed" type="checkbox" value="true"/>
+       Пройдено
+      </label>
+     </p>
+    </fieldset>
+    <p class="form__actions">
+     <button type="submit">
+      Додати
+     </button>
+     <button type="reset">
+      Очистити
+     </button>
+    </p>
+   </form>
+  </main>
+  <footer class="site-footer">
+   <p>
+    © 2026 Владислав Чесной
+   </p>
+   <p>
+    <a href="mailto:evilgamerx228@gmail.com">
+     Контакти
+    </a>
+   </p>
+   <p>
+    <a aria-current="page" href="admin.html">
+     Адміністрування
+    </a>
+   </p>
+  </footer>
+ </body>
+</html>

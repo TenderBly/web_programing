@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="uk">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Деталі гри – Каталог відеоігор
+  </title>
+  <meta content="Деталі гри: навчальний каталог відеоігор Владислава Чесного" name="description"/>
+  <link href="favicon.ico" rel="icon"/>
+  <link href="css/main.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <p class="site-header__brand">
+    <strong>
+     Каталог відеоігор
+    </strong>
+   </p>
+   <nav aria-label="Основна навігація" class="site-nav">
+    <ul>
+     <li>
+      <a href="index.html">
+       Каталог
+      </a>
+     </li>
+     <li>
+      <a aria-current="page" href="details.html">
+       Деталі гри
+      </a>
+     </li>
+     <li>
+      <a href="about.html">
+       Про проєкт
+      </a>
+     </li>
+    </ul>
+   </nav>
+   <form action="index.html" class="site-header__search" method="get">
+    <label for="site-search">
+     Пошук гри
+    </label>
+    <input id="site-search" name="q" type="search"/>
+    <button type="submit">
+     Знайти
+    </button>
+   </form>
+  </header>
+  <main>
+   <nav aria-label="Хлібні крихти" class="breadcrumbs">
+    <ol>
+     <li>
+      <a href="index.html">
+       Каталог
+      </a>
+     </li>
+     <li aria-current="page">
+      The Witcher 3: Wild Hunt
+     </li>
+    </ol>
+   </nav>
+   <h1>
+    The Witcher 3: Wild Hunt
+   </h1>
+   <nav aria-label="На цій сторінці" class="page-nav">
+    <ul>
+     <li>
+      <a href="#description">
+       Опис
+      </a>
+     </li>
+     <li>
+      <a href="#characteristics">
+       Характеристики
+      </a>
+     </li>
+     <li>
+      <a href="#requirements">
+       Системні вимоги
+      </a>
+     </li>
+    </ul>
+   </nav>
+   <section id="description">
+    <h2>
+     Опис
+    </h2>
+    <p>
+     <strong>
+      The Witcher 3: Wild Hunt
+     </strong>
+     — Епічна рольова гра про відьмака Ґеральта з Рівії.
+    </p>
+    <p>
+     Гравець досліджує відкритий світ, виконує завдання та приймає рішення, які впливають на розвиток сюжету.
+    </p>
+   </section>
+   <section id="characteristics">
+    <h2>
+     Характеристики
+    </h2>
+    <div class="details-layout">
+     <figure>
+      <picture>
+       <source srcset="images/witcher3.webp" type="image/webp"/>
+       <img alt="Обкладинка гри з Ґеральтом" fetchpriority="high" height="378" src="images/witcher3-large.jpg" width="859"/>
+      </picture>
+      <figcaption>
+       Обкладинка The Witcher 3
+      </figcaption>
+     </figure>
+     <dl>
+      <div>
+       <dt>
+        Жанр
+       </dt>
+       <dd>
+        RPG
+       </dd>
+      </div>
+      <div>
+       <dt>
+        Дата випуску
+       </dt>
+       <dd>
+        <time datetime="2015-05-19">
+         2015-05-19
+        </time>
+       </dd>
+      </div>
+      <div>
+       <dt>
+        Час проходження
+       </dt>
+       <dd>
+        <data value="100">
+         100 год.
+        </data>
+       </dd>
+      </div>
+      <div>
+       <dt>
+        Платформа
+       </dt>
+       <dd>
+        PC / Консолі
+       </dd>
+      </div>
+      <div>
+       <dt>
+        Статус
+       </dt>
+       <dd>
+        Пройдено
+       </dd>
+      </div>
+     </dl>
+    </div>
+   </section>
+   <section id="requirements">
+    <h2>
+     Системні вимоги
+    </h2>
+    <div class="table-wrap">
+     <table>
+      <caption>
+       Орієнтовні вимоги оригінальної PC-версії
+      </caption>
+      <thead>
+       <tr>
+        <th scope="col">
+         Параметр
+        </th>
+        <th scope="col">
+         Мінімальні
+        </th>
+        <th scope="col">
+         Рекомендовані
+        </th>
+       </tr>
+      </thead>
+      <tbody>
+       <tr>
+        <th scope="row">
+         Процесор
+        </th>
+        <td>
+         Intel Core i5-2500K
+        </td>
+        <td>
+         Intel Core i7-3770
+        </td>
+       </tr>
+       <tr>
+        <th scope="row">
+         Оперативна пам’ять
+        </th>
+        <td>
+         6 ГБ
+        </td>
+        <td>
+         8 ГБ
+        </td>
+       </tr>
+       <tr>
+        <th scope="row">
+         Відеокарта
+        </th>
+        <td>
+         GTX 660
+        </td>
+        <td>
+         GTX 770
+        </td>
+       </tr>
+      </tbody>
+     </table>
+    </div>
+   </section>
+   <p>
+    <a href="index.html">
+     Повернутися до каталогу
+    </a>
+   </p>
+   <section aria-labelledby="review-title">
+    <h2 id="review-title">
+     Відгук
+    </h2>
+    <form action="details.html" class="form" id="review-form" method="get">
+     <p>
+      <label for="review-name">
+       Ім’я
+      </label>
+      <input autocomplete="name" id="review-name" name="name" required="" type="text"/>
+     </p>
+     <p>
+      <label for="email">
+       Електронна пошта
+      </label>
+      <input autocomplete="email" id="email" name="email" required="" type="email"/>
+     </p>
+     <p>
+      <label for="phone">
+       Телефон
+      </label>
+      <input aria-describedby="phone-hint" autocomplete="tel" id="phone" name="phone" type="tel"/>
+      <small class="hint" id="phone-hint">
+       Наприклад, +380501234567.
+      </small>
+     </p>
+     <fieldset>
+      <legend>
+       Оцінка
+      </legend>
+      <div class="ratings">
+       <label>
+        <input name="rating" required="" type="radio" value="1"/>
+        1
+       </label>
+       <label>
+        <input name="rating" type="radio" value="2"/>
+        2
+       </label>
+       <label>
+        <input name="rating" type="radio" value="3"/>
+        3
+       </label>
+       <label>
+        <input name="rating" type="radio" value="4"/>
+        4
+       </label>
+       <label>
+        <input name="rating" type="radio" value="5"/>
+        5
+       </label>
+      </div>
+     </fieldset>
+     <p>
+      <label for="played-platform">
+       Платформа, на якій грали
+      </label>
+      <input id="played-platform" list="platforms" name="playedPlatform"/>
+      <datalist id="platforms">
+       <option value="PC">
+        <option value="PlayStation">
+         <option value="Xbox">
+          <option value="Nintendo Switch">
+          </option>
+         </option>
+        </option>
+       </option>
+      </datalist>
+     </p>
+     <p>
+      <label for="comment">
+       Коментар
+      </label>
+      <textarea id="comment" maxlength="500" minlength="10" name="comment" required="" rows="4"></textarea>
+     </p>
+     <p class="check">
+      <label>
+       <input name="consent" required="" type="checkbox" value="yes"/>
+       Погоджуюся з правилами публікації
+      </label>
+     </p>
+     <p class="form__actions">
+      <button type="submit">
+       Надіслати відгук
+      </button>
+      <button type="reset">
+       Очистити
+      </button>
+     </p>
+    </form>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <p>
+    © 2026 Владислав Чесной
+   </p>
+   <p>
+    <a href="mailto:evilgamerx228@gmail.com">
+     Контакти
+    </a>
+   </p>
+   <p>
+    <a href="admin.html">
+     Адміністрування
+    </a>
+   </p>
+  </footer>
+ </body>
+</html>

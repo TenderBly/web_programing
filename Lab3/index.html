@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="uk">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Каталог – Каталог відеоігор
+  </title>
+  <meta content="Каталог: навчальний каталог відеоігор Владислава Чесного" name="description"/>
+  <link href="favicon.ico" rel="icon"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <p class="site-header__brand">
+    <strong>
+     Каталог відеоігор
+    </strong>
+   </p>
+   <nav aria-label="Основна навігація" class="site-nav">
+    <ul>
+     <li>
+      <a aria-current="page" href="index.html">
+       Каталог
+      </a>
+     </li>
+     <li>
+      <a href="details.html">
+       Деталі гри
+      </a>
+     </li>
+     <li>
+      <a href="about.html">
+       Про проєкт
+      </a>
+     </li>
+    </ul>
+   </nav>
+   <form action="index.html" class="site-header__search" method="get">
+    <label for="site-search">
+     Пошук гри
+    </label>
+    <input id="site-search" name="q" type="search"/>
+    <button type="submit">
+     Знайти
+    </button>
+   </form>
+  </header>
+  <main>
+   <h1>
+    Каталог відеоігор
+   </h1>
+   <p>
+    Добірка ігор різних жанрів із персональними позначками проходження.
+   </p>
+   <section>
+    <h2>
+     Фільтр каталогу
+    </h2>
+    <form action="index.html" class="filters" method="get">
+     <p>
+      <label for="filter-search">
+       Назва гри
+      </label>
+      <input id="filter-search" name="q" type="search"/>
+     </p>
+     <p class="genre-field">
+      <label for="genre-filter">
+       Жанр
+      </label>
+      <select id="genre-filter" name="genre">
+       <option value="all">
+        Всі жанри
+       </option>
+       <option>
+        RPG
+       </option>
+       <option>
+        Action/RPG
+       </option>
+       <option>
+        Пісочниця
+       </option>
+       <option>
+        Головоломка
+       </option>
+       <option>
+        Шутер
+       </option>
+       <option>
+        Симулятор фермера
+       </option>
+      </select>
+     </p>
+     <p>
+      <label for="sort">
+       Сортування
+      </label>
+      <select id="sort" name="sort">
+       <option value="title">
+        За назвою
+       </option>
+       <option value="hours">
+        За часом
+       </option>
+      </select>
+     </p>
+     <button type="submit">
+      Застосувати
+     </button>
+    </form>
+   </section>
+   <section id="catalog">
+    <h2>
+     Ігри
+    </h2>
+    <ul class="game-list">
+     <li>
+      <article class="game-card" data-completed="true">
+       <h3>
+        <a href="details.html">
+         The Witcher 3: Wild Hunt
+        </a>
+       </h3>
+       <img alt="Обкладинка The Witcher 3: Wild Hunt" class="game-cover" height="378" loading="lazy" sizes="(max-width: 600px) 100vw, 800px" src="images/witcher3-large.jpg" srcset="images/witcher3-small.jpg 400w, images/witcher3-large.jpg 859w" width="859"/>
+       <p>
+        <span class="category">
+         RPG
+        </span>
+        <span class="platform">
+         PC / Консолі
+        </span>
+       </p>
+       <p>
+        Рік випуску:
+        <time datetime="2015-05-19">
+         2015
+        </time>
+       </p>
+       <p>
+        Епічна рольова гра про відьмака Ґеральта з Рівії.
+       </p>
+       <footer class="game-card__footer">
+        <p>
+         Час проходження:
+         <data value="100">
+          100 год.
+         </data>
+        </p>
+        <p class="game-card__status">
+         Пройдено
+        </p>
+        <a href="details.html">
+         Деталі: The Witcher 3: Wild Hunt
+        </a>
+       </footer>
+      </article>
+     </li>
+     <li>
+      <article class="game-card" data-completed="true">
+       <h3>
+        <a href="details.html">
+         Cyberpunk 2077
+        </a>
+       </h3>
+       <img alt="Обкладинка Cyberpunk 2077" class="game-cover" height="198" loading="lazy" sizes="(max-width: 600px) 100vw, 800px" src="images/cyberpunk-large.jpg" srcset="images/cyberpunk-small.jpg 400w, images/cyberpunk-large.jpg 800w" width="800"/>
+       <p>
+        <span class="category">
+         Action/RPG
+        </span>
+        <span class="platform">
+         PC / Консолі
+        </span>
+       </p>
+       <p>
+        Рік випуску:
+        <time datetime="2020-12-10">
+         2020
+        </time>
+       </p>
+       <p>
+        Пригодницька рольова гра у відкритому світі мегаполіса Найт-Сіті.
+       </p>
+       <footer class="game-card__footer">
+        <p>
+         Час проходження:
+         <data value="60">
+          60 год.
+         </data>
+        </p>
+        <p class="game-card__status">
+         Пройдено
+        </p>
+        <a href="details.html">
+         Деталі: Cyberpunk 2077
+        </a>
+       </footer>
+      </article>
+     </li>
+     <li>
+      <article class="game-card" data-completed="false">
+       <h3>
+        <a href="details.html">
+         Minecraft
+        </a>
+       </h3>
+       <img alt="Обкладинка Minecraft" class="game-cover" height="450" loading="lazy" sizes="(max-width: 600px) 100vw, 800px" src="images/minecraft-large.jpg" srcset="images/minecraft-small.jpg 400w, images/minecraft-large.jpg 800w" width="800"/>
+       <p>
+        <span class="category">
+         Пісочниця
+        </span>
+        <span class="platform">
+         PC / Консолі
+        </span>
+       </p>
+       <p>
+        Рік випуску:
+        <time datetime="2011-11-18">
+         2011
+        </time>
+       </p>
+       <p>
+        Гра-пісочниця, яка дозволяє будувати з кубиків у тривимірному світі.
+       </p>
+       <footer class="game-card__footer">
+        <p>
+         Час проходження:
+         <data value="500">
+          500+ год.
+         </data>
+        </p>
+        <p class="game-card__status">
+         Не пройдено
+        </p>
+        <a href="details.html">
+         Деталі: Minecraft
+        </a>
+       </footer>
+      </article>
+     </li>
+     <li>
+      <article class="game-card" data-completed="true">
+       <h3>
+        <a href="details.html">
+         Portal 2
+        </a>
+       </h3>
+       <img alt="Обкладинка Portal 2" class="game-cover" height="260" loading="lazy" sizes="(max-width: 600px) 100vw, 800px" src="images/portal2-large.jpg" srcset="images/portal2-small.jpg 400w, images/portal2-large.jpg 799w" width="799"/>
+       <p>
+        <span class="category">
+         Головоломка
+        </span>
+        <span class="platform">
+         PC / Консолі
+        </span>
+       </p>
+       <p>
+        Рік випуску:
+        <time datetime="2011-04-18">
+         2011
+        </time>
+       </p>
+       <p>
+        Гра-головоломка від першої особи, що використовує механіку порталів.
+       </p>
+       <footer class="game-card__footer">
+        <p>
+         Час проходження:
+         <data value="10">
+          10 год.
+         </data>
+        </p>
+        <p class="game-card__status">
+         Пройдено
+        </p>
+        <a href="details.html">
+         Деталі: Portal 2
+        </a>
+       </footer>
+      </article>
+     </li>
+     <li>
+      <article class="game-card" data-completed="true">
+       <h3>
+        <a href="details.html">
+         Half-Life 2
+        </a>
+       </h3>
+       <img alt="Обкладинка Half-Life 2" class="game-cover" height="693" loading="lazy" sizes="(max-width: 600px) 100vw, 800px" src="images/hl2-large.jpg" srcset="images/hl2-small.jpg 400w, images/hl2-large.jpg 800w" width="800"/>
+       <p>
+        <span class="category">
+         Шутер
+        </span>
+        <span class="platform">
+         PC
+        </span>
+       </p>
+       <p>
+        Рік випуску:
+        <time datetime="2004-11-16">
+         2004
+        </time>
+       </p>
+       <p>
+        Легендарний науково-фантастичний шутер від першої особи.
+       </p>
+       <footer class="game-card__footer">
+        <p>
+         Час проходження:
+         <data value="15">
+          15 год.
+         </data>
+        </p>
+        <p class="game-card__status">
+         Пройдено
+        </p>
+        <a href="details.html">
+         Деталі: Half-Life 2
+        </a>
+       </footer>
+      </article>
+     </li>
+     <li>
+      <article class="game-card" data-completed="false">
+       <h3>
+        <a href="details.html">
+         Stardew Valley
+        </a>
+       </h3>
+       <img alt="Обкладинка Stardew Valley" class="game-cover" height="367" loading="lazy" sizes="(max-width: 600px) 100vw, 800px" src="images/stardew-large.jpg" srcset="images/stardew-small.jpg 400w, images/stardew-large.jpg 800w" width="800"/>
+       <p>
+        <span class="category">
+         Симулятор фермера
+        </span>
+        <span class="platform">
+         PC / Консолі
+        </span>
+       </p>
+       <p>
+        Рік випуску:
+        <time datetime="2016-02-26">
+         2016
+        </time>
+       </p>
+       <p>
+        Інді-симулятор ферми з елементами рольової гри.
+       </p>
+       <footer class="game-card__footer">
+        <p>
+         Час проходження:
+         <data value="80">
+          80 год.
+         </data>
+        </p>
+        <p class="game-card__status">
+         Не пройдено
+        </p>
+        <a href="details.html">
+         Деталі: Stardew Valley
+        </a>
+       </footer>
+      </article>
+     </li>
+    </ul>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <p>
+    © 2026 Владислав Чесной
+   </p>
+   <p>
+    <a href="mailto:evilgamerx228@gmail.com">
+     Контакти
+    </a>
+   </p>
+  </footer>
+ </body>
+</html>

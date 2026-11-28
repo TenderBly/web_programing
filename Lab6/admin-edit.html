@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="uk">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Редагування – Каталог відеоігор
+  </title>
+  <meta content="Редагування: навчальний каталог відеоігор Владислава Чесного" name="description"/>
+  <link href="favicon.ico" rel="icon"/>
+  <link href="css/main.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <p class="site-header__brand">
+    <strong>
+     Каталог відеоігор
+    </strong>
+   </p>
+   <nav aria-label="Основна навігація" class="site-nav">
+    <ul>
+     <li>
+      <a href="index.html">
+       Каталог
+      </a>
+     </li>
+     <li>
+      <a href="details.html">
+       Деталі гри
+      </a>
+     </li>
+     <li>
+      <a href="about.html">
+       Про проєкт
+      </a>
+     </li>
+    </ul>
+   </nav>
+   <form action="index.html" class="site-header__search" method="get">
+    <label for="site-search">
+     Пошук гри
+    </label>
+    <input id="site-search" name="q" type="search"/>
+    <button type="submit">
+     Знайти
+    </button>
+   </form>
+  </header>
+  <main>
+   <nav aria-label="Хлібні крихти" class="breadcrumbs">
+    <ol>
+     <li>
+      <a href="admin.html">
+       Адміністрування
+      </a>
+     </li>
+     <li aria-current="page">
+      Редагування: The Witcher 3: Wild Hunt
+     </li>
+    </ol>
+   </nav>
+   <h1>
+    Редагування: The Witcher 3: Wild Hunt
+   </h1>
+   <form action="admin-edit.html" class="form" id="item-form" method="get">
+    <input name="id" type="hidden" value="1"/>
+    <fieldset>
+     <legend>
+      Основні дані
+     </legend>
+     <p>
+      <label for="title">
+       Назва
+      </label>
+      <input id="title" maxlength="100" minlength="2" name="title" required="" type="text" value="The Witcher 3: Wild Hunt"/>
+     </p>
+     <p>
+      <label for="image">
+       Обкладинка
+      </label>
+      <small class="hint">
+       Поточний файл: witcher3-large.jpg. Новий файл можна вибрати за потреби.
+      </small>
+      <input accept="image/jpeg,image/webp,image/png" id="image" name="image" type="file"/>
+     </p>
+     <p>
+      <label for="genre">
+       Жанр
+      </label>
+      <select id="genre" name="genre" required="">
+       <option value="">
+        Оберіть жанр
+       </option>
+       <option selected="">
+        RPG
+       </option>
+       <option>
+        Action/RPG
+       </option>
+       <option>
+        Пісочниця
+       </option>
+       <option>
+        Головоломка
+       </option>
+       <option>
+        Шутер
+       </option>
+       <option>
+        Симулятор фермера
+       </option>
+      </select>
+     </p>
+     <p>
+      <label for="platform">
+       Платформа
+      </label>
+      <select id="platform" name="platform" required="">
+       <option value="">
+        Оберіть платформу
+       </option>
+       <optgroup label="Комп’ютери">
+        <option>
+         PC
+        </option>
+        <option selected="" value="PC / Консолі">
+         PC / Консолі
+        </option>
+       </optgroup>
+       <optgroup label="Консолі">
+        <option>
+         PlayStation
+        </option>
+        <option>
+         Xbox
+        </option>
+        <option>
+         Nintendo Switch
+        </option>
+       </optgroup>
+      </select>
+     </p>
+     <p>
+      <label for="hours">
+       Час проходження, год
+      </label>
+      <input aria-describedby="hours-hint" id="hours" max="10000" min="1" name="hours" required="" step="1" type="number" value="100"/>
+      <small class="hint" id="hours-hint">
+       Від 1 до 10000 годин.
+      </small>
+     </p>
+     <p>
+      <label for="release">
+       Дата випуску
+      </label>
+      <input id="release" max="2026-12-31" min="1970-01-01" name="releaseDate" required="" type="date" value="2015-05-19"/>
+     </p>
+     <p>
+      <label for="code">
+       Код гри
+      </label>
+      <input aria-describedby="code-hint" id="code" name="code" pattern="[A-Z]{2}[0-9]{3}" required="" type="text" value="WH003"/>
+      <small class="hint" id="code-hint">
+       Дві великі латинські літери та три цифри.
+      </small>
+     </p>
+    </fieldset>
+    <fieldset>
+     <legend>
+      Опис і проходження
+     </legend>
+     <p>
+      <label for="description-input">
+       Опис
+      </label>
+      <textarea id="description-input" maxlength="1000" name="description" rows="4">Епічна рольова гра про відьмака Ґеральта з Рівії.</textarea>
+     </p>
+     <p class="check">
+      <label>
+       <input checked="" name="completed" type="checkbox" value="true"/>
+       Пройдено
+      </label>
+     </p>
+    </fieldset>
+    <p class="form__actions">
+     <button type="submit">
+      Зберегти зміни
+     </button>
+     <button type="reset">
+      Скасувати зміни
+     </button>
+    </p>
+   </form>
+   <p>
+    <a href="admin.html">
+     Повернутися до адміністрування
+    </a>
+   </p>
+  </main>
+  <footer class="site-footer">
+   <p>
+    © 2026 Владислав Чесной
+   </p>
+   <p>
+    <a href="mailto:evilgamerx228@gmail.com">
+     Контакти
+    </a>
+   </p>
+   <p>
+    <a href="admin.html">
+     Адміністрування
+    </a>
+   </p>
+  </footer>
+ </body>
+</html>

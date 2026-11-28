@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="uk">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Про проєкт – Каталог відеоігор
+  </title>
+  <meta content="Про проєкт: навчальний каталог відеоігор Владислава Чесного" name="description"/>
+  <link href="favicon.ico" rel="icon"/>
+ </head>
+ <body>
+  <header class="site-header">
+   <p class="site-header__brand">
+    <strong>
+     Каталог відеоігор
+    </strong>
+   </p>
+   <nav aria-label="Основна навігація" class="site-nav">
+    <ul>
+     <li>
+      <a href="index.html">
+       Каталог
+      </a>
+     </li>
+     <li>
+      <a href="details.html">
+       Деталі гри
+      </a>
+     </li>
+     <li>
+      <a aria-current="page" href="about.html">
+       Про проєкт
+      </a>
+     </li>
+    </ul>
+   </nav>
+   <form action="index.html" class="site-header__search" method="get">
+    <label for="site-search">
+     Пошук гри
+    </label>
+    <input id="site-search" name="q" type="search"/>
+    <button type="submit">
+     Знайти
+    </button>
+   </form>
+  </header>
+  <main>
+   <nav aria-label="Хлібні крихти" class="breadcrumbs">
+    <ol>
+     <li>
+      <a href="index.html">
+       Каталог
+      </a>
+     </li>
+     <li aria-current="page">
+      Про проєкт
+     </li>
+    </ol>
+   </nav>
+   <h1>
+    Про проєкт
+   </h1>
+   <section>
+    <h2>
+     Про мене
+    </h2>
+    <p>
+     Владислав Чесной, студент Сумського державного університету (спеціальність «Інформатика»). Цікавлюся веброзробкою, програмуванням та відеоіграми.
+    </p>
+   </section>
+   <p>
+    Навчальний каталог відеоігор для перегляду описів, жанрів та часу проходження.
+   </p>
+   <h2>
+    Як користуватися каталогом
+   </h2>
+   <ol>
+    <li>
+     Відкрийте каталог.
+    </li>
+    <li>
+     Оберіть жанр або введіть назву.
+    </li>
+    <li>
+     Перегляньте картку гри.
+    </li>
+    <li>
+     Відкрийте сторінку деталей.
+    </li>
+   </ol>
+   <h2>
+    Майбутні можливості
+   </h2>
+   <ul>
+    <li>
+     Динамічна фільтрація
+    </li>
+    <li>
+     Сортування за часом проходження
+    </li>
+    <li>
+     Збереження відгуків
+    </li>
+   </ul>
+   <h2>
+    Звукова заставка каталогу
+   </h2>
+   <audio controls="" preload="metadata">
+    <source src="media/overview.ogg" type="audio/ogg"/>
+    <source src="media/overview.wav" type="audio/wav"/>
+    Ваш браузер не підтримує аудіо.
+    <a href="media/overview.wav">
+     Завантажити аудіо
+    </a>
+    .
+   </audio>
+   <p>
+    Коротка оригінальна електронна мелодія без мовлення, створена для демонстрації аудіоелемента.
+   </p>
+   <h2>
+    Часті запитання
+   </h2>
+   <details name="faq">
+    <summary>
+     Що означає час проходження?
+    </summary>
+    <p>
+     Орієнтовна кількість годин гри.
+    </p>
+   </details>
+   <details name="faq">
+    <summary>
+     Чи працює фільтрація?
+    </summary>
+    <p>
+     Поки що форма лише передає параметри GET.
+    </p>
+   </details>
+   <details name="faq">
+    <summary>
+     Чи всі ігри мають власні деталі?
+    </summary>
+    <p>
+     Поки що доступний приклад для The Witcher 3.
+    </p>
+   </details>
+   <h2>
+    Контакти
+   </h2>
+   <address>
+    Владислав Чесной,
+    <a href="mailto:evilgamerx228@gmail.com">
+     evilgamerx228@gmail.com
+    </a>
+   </address>
+  </main>
+  <footer class="site-footer">
+   <p>
+    © 2026 Владислав Чесной
+   </p>
+   <p>
+    <a href="mailto:evilgamerx228@gmail.com">
+     Контакти
+    </a>
+   </p>
+   <p>
+    <a href="admin.html">
+     Адміністрування
+    </a>
+   </p>
+  </footer>
+ </body>
+</html>
